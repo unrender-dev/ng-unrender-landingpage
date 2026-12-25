@@ -65,7 +65,7 @@ export class Contact implements AfterViewInit, OnDestroy {
   ];
 
   // WhatsApp e QR = Link Rastreável do SGA Ctrl+B (endereço vindo do cofre).
-  private readonly whatsappBase = signal('https://wa.me/5565999207154');
+  private readonly whatsappBase = signal('https://wa.me/5565981003557');
 
   /** Link do WhatsApp com a mensagem inicial no idioma atual. */
   readonly whatsappLink = computed(() => {

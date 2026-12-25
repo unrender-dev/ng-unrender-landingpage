@@ -42,7 +42,7 @@ export class ProdutosPosModalService {
   readonly categorias = computed(() => categoriasPosLocalizadas(this.i18n.lang()));
 
   readonly sgaSincronizado = signal<boolean>(false);
-  readonly whatsappBase = signal<string>('https://wa.me/5565999207154');
+  readonly whatsappBase = signal<string>('https://wa.me/5565981003557');
 
   private carregando = false;
 

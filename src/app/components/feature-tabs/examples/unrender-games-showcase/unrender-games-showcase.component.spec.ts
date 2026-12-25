@@ -11,7 +11,7 @@ describe('UnrenderGamesShowcaseComponent', () => {
 
   beforeEach(async () => {
     mockPosModal = jasmine.createSpyObj('ProdutosPosModalService', ['abrirPedido', 'abrirDetalhe', 'produtoPorId']);
-    (mockPosModal as any).whatsappBase = signal('https://wa.me/5565999207154');
+    (mockPosModal as any).whatsappBase = signal('https://wa.me/5565981003557');
     mockPosModal.produtoPorId.and.callFake((id: string) =>
       id === 'totem-interativo-55' ? ({ id, priceSale: 'R$ 3.499', priceRent: 'R$ 329 / mês', image: '/x.svg' } as any) : undefined,
     );

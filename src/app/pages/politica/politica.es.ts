@@ -81,7 +81,7 @@ export const ES: PoliticaTexto = {
     zip: 'CEP (código postal): 78050-020 • Brasil',
     dpoTitle: 'Canal directo del DPO (Data Protection Officer)',
     dpoText:
-      'De conformidad con el art. 41 de la Ley n.º 13.709/2018 (LGPD, Ley General de Protección de Datos de Brasil), cualquier solicitud, consulta o comunicación con la Autoridad Nacional de Protección de Datos de Brasil (ANPD) debe dirigirse al correo {mail:privacy} (con el asunto <strong>DPO</strong>) o al teléfono comercial <strong>+55 65 99920-7154</strong>.',
+      'De conformidad con el art. 41 de la Ley n.º 13.709/2018 (LGPD, Ley General de Protección de Datos de Brasil), cualquier solicitud, consulta o comunicación con la Autoridad Nacional de Protección de Datos de Brasil (ANPD) debe dirigirse al correo {mail:privacy} (con el asunto <strong>DPO</strong>) o al teléfono comercial <strong>+55 65 98100-3557</strong>.',
   },
 
   s2: {
@@ -334,7 +334,7 @@ export const ES: PoliticaTexto = {
     dpoEmailLabel: 'Correo del delegado de protección de datos (DPO):',
     supportLabel: 'Soporte general y operaciones:',
     phoneLabel: 'Teléfono / WhatsApp comercial:',
-    phone: '+55 65 99920-7154',
+    phone: '+55 65 98100-3557',
     venueLabel: 'Fuero elegido:',
     venue: 'Tribunales de la comarca de Cuiabá, Estado de Mato Grosso, Brasil',
   },

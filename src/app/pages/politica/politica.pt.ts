@@ -78,7 +78,7 @@ export const PT: PoliticaTexto = {
     zip: 'CEP: 78050-020 • Brasil',
     dpoTitle: 'Canal direto do DPO (Data Protection Officer)',
     dpoText:
-      'Nos termos do art. 41 da Lei nº 13.709/2018 (LGPD), qualquer solicitação, questionamento ou comunicação com a Autoridade Nacional de Proteção de Dados (ANPD) deve ser direcionada ao e-mail {mail:privacy} (com assunto <strong>DPO</strong>) ou via telefone comercial <strong>(65) 99920-7154</strong>.',
+      'Nos termos do art. 41 da Lei nº 13.709/2018 (LGPD), qualquer solicitação, questionamento ou comunicação com a Autoridade Nacional de Proteção de Dados (ANPD) deve ser direcionada ao e-mail {mail:privacy} (com assunto <strong>DPO</strong>) ou via telefone comercial <strong>(65) 98100-3557</strong>.',
   },
 
   s2: {
@@ -316,7 +316,7 @@ export const PT: PoliticaTexto = {
     dpoEmailLabel: 'E-mail do encarregado (DPO):',
     supportLabel: 'Suporte geral e operações:',
     phoneLabel: 'Telefone / WhatsApp comercial:',
-    phone: '(65) 99920-7154',
+    phone: '(65) 98100-3557',
     venueLabel: 'Foro eleito:',
     venue: 'Comarca de Cuiabá, Estado de Mato Grosso, Brasil',
   },

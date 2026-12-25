@@ -80,7 +80,7 @@ export const EN: PoliticaTexto = {
     zip: 'CEP (postal code): 78050-020 • Brazil',
     dpoTitle: 'Direct line to the DPO (Data Protection Officer)',
     dpoText:
-      'Pursuant to Article 41 of Law No. 13,709/2018 (LGPD, Brazil’s General Data Protection Law), any request, inquiry or communication with the Brazilian National Data Protection Authority (ANPD) must be sent to {mail:privacy} (with the subject <strong>DPO</strong>) or made by phone on our business line, <strong>+55 65 99920-7154</strong>.',
+      'Pursuant to Article 41 of Law No. 13,709/2018 (LGPD, Brazil’s General Data Protection Law), any request, inquiry or communication with the Brazilian National Data Protection Authority (ANPD) must be sent to {mail:privacy} (with the subject <strong>DPO</strong>) or made by phone on our business line, <strong>+55 65 98100-3557</strong>.',
   },
 
   s2: {
@@ -333,7 +333,7 @@ export const EN: PoliticaTexto = {
     dpoEmailLabel: 'Data Protection Officer (DPO) email:',
     supportLabel: 'General support and operations:',
     phoneLabel: 'Business phone / WhatsApp:',
-    phone: '+55 65 99920-7154',
+    phone: '+55 65 98100-3557',
     venueLabel: 'Chosen jurisdiction:',
     venue: 'Courts of the judicial district (comarca) of Cuiabá, State of Mato Grosso, Brazil',
   },

@@ -11,7 +11,7 @@
  */
 const SITE = 'unrender-dev';
 const CHAVE = 'unrender_dev_visitante';
-const WHATSAPP_PADRAO = 'https://wa.me/5565999207154';
+const WHATSAPP_PADRAO = 'https://wa.me/5565981003557';
 
 export interface SgaCtrlb {
   api: string;
