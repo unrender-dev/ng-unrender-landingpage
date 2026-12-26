@@ -270,6 +270,28 @@ const SOFTWARE_ITEMS: SoftwareItem[] = [
     ],
   },
   {
+    id: 'manilha',
+    key: 'manilha',
+    badge: 'badge_game',
+    isCtrlbSector: false,
+    logo: '/manilha-logo.png',
+    link: 'https://truco.gustavolara.pro',
+    slides: [
+      { src: REAL + 'manilha-mesa.png', key: 'manilha_1' },
+      { src: REAL + 'manilha-salao.png', key: 'manilha_2' },
+    ],
+  },
+  {
+    id: 'netlog',
+    key: 'netlog',
+    badge: 'badge_app',
+    isCtrlbSector: false,
+    logo: '/netlog-logo.png',
+    link: 'https://bonusnet.unrender.pro',
+    // Só a tela de entrada: o painel aberto mostra dados de rede de uma pessoa real.
+    slides: [{ src: REAL + 'netlog-login.png', key: 'netlog_1' }],
+  },
+  {
     id: 'landing-page',
     key: 'lp',
     badge: 'badge_web',

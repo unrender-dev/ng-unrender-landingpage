@@ -41,6 +41,19 @@ describe('Home', () => {
     expect(el.querySelectorAll('.sistemas-item__name')[1]?.textContent).toContain('Gyms & Studios');
   });
 
+  it('mostra Manilha e NetLog, e do NetLog só a tela de entrada', () => {
+    const ids = component.softwareItems.map((i) => i.id);
+    expect(ids).toContain('manilha');
+    expect(ids.filter((id) => id === 'netlog').length).toBe(1);
+    const netlog = component.softwareItems.find((i) => i.id === 'netlog')!;
+    expect(netlog.slides.map((s) => s.src)).toEqual(['/images/real-screens/netlog-login.png']);
+    for (const lang of ['pt', 'en', 'es', 'fr'] as const) {
+      i18n.set(lang);
+      expect(component.itemSummary(netlog)).withContext(lang).toBeTruthy();
+      expect(component.itemBadge(netlog)).withContext(lang).not.toContain('badge_');
+    }
+  });
+
   it('mantém as âncoras usadas pela navbar', () => {
     const el: HTMLElement = fixture.nativeElement;
     for (const id of ['sistemas', 'serviços', 'contato']) {
