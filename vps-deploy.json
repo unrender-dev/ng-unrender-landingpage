@@ -1,0 +1,9 @@
+{
+  "type": "static",
+  "name": "unrender",
+  "domain": "unrender.pro",
+  "aliases": ["www.unrender.pro"],
+  "build": "npm run build:ssg",
+  "dir": "dist/ng-unrender-landing-page/browser",
+  "spa": true
+}
